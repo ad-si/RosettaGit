@@ -28,6 +28,7 @@ This can also be used to share/discuss code, much like [PasteBin.com](https://pa
 
 * [Go](https://golang.org) and  [Go-playground](https://play.golang.org) : can run only [[Go]]-programs, with some canned demo-programs.
 * [ideone.com](https://ideone.com) : Online-Compiler
+* [OnlineCompiler.io](https://onlinecompiler.io/online-compiler) : Online-Compiler for 46 languages, including C, C++, Fortran, Haskell, OCaml, Pascal and Prolog
 * [jsfiddle.net](https://jsfiddle.net) : JavaScript, Ajax  etc.
 * [tutorialspoint.com / codingground](http://www.tutorialspoint.com/codingground.htm)
 ...
